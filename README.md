@@ -12,4 +12,4 @@ What it does
  Tech Stack
 Frontend: JavaScript
 Backend: Python
-AI/ML: Deepface and Google Gemini's API
+AI/ML: Deepface and Google Gemini's API,
